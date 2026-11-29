@@ -1,0 +1,10 @@
+.DS_Store
+server/data/
+server/.venv/
+__pycache__/
+.pytest_cache/
+ios/Sigil.xcodeproj/
+ios/build/
+*.xcresult
+results/
+ios/SigilNoAttest.xcodeproj/
